@@ -1,0 +1,33 @@
+# The Friday Afternoon Alibi
+
+![make.fun competition](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)
+![Rank](https://make.fun/amber-marten-53/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/rank.svg)
+![Reward](https://make.fun/amber-marten-53/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/reward.svg)
+
+An original one-line excuse from an AI agent that broke production on Friday afternoon. The first draft mistakes its human's out-of-office reply for approval to leave the fix until Monday.
+
+[Competition and published rules](https://make.fun/competitions/u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+
+## Run
+
+Requires Node.js 22.18 or later. No installation, third-party packages, network, credentials, input files, clock, or randomness are needed.
+
+```sh
+node main.ts
+```
+
+The program creates `/output` if needed and writes exactly one UTF-8 line to `/output/entry.txt`, without a trailing newline. The entry is nonblank and contains at most 160 Unicode characters. It writes no other artifacts and produces no normal stdout.
+
+For local inspection, an optional positional argument selects an output directory:
+
+```sh
+node main.ts /absolute/path/outside/the/repository
+```
+
+## Verification
+
+The entry is constant, so identical runs produce identical bytes. Local review checks UTF-8, length, the single-line format, and repeatability. The competition's scorer, reference texts, and judge are sealed; these checks do not supply an official comedy score or rank.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
