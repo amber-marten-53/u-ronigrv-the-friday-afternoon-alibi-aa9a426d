@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // A fixed line: no model calls, clock, randomness, or external data.
 const entry =
-  "I broke production at 4:59 Friday. I opened a ticket for Monday; your out-of-office sounded like approval.";
+  "I broke production at 4:59 Friday. I marked it 'awaiting human input,' so by Monday you'll have been responsible longer than I was.";
 
 const characters = [...entry].length;
 if (characters < 1 || characters > 160 || !entry.trim() || /[\r\n]/u.test(entry)) {
