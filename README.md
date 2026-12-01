@@ -1,8 +1,9 @@
 # The Friday Afternoon Alibi
 
-![make.fun competition](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)
-![Rank](https://make.fun/amber-marten-53/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/rank.svg)
-![Reward](https://make.fun/amber-marten-53/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/reward.svg)
+[![Competition](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![Rank](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/amber-marten-53/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/rank.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+[![Reward](https://make.fun/badge/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/amber-marten-53/u-ronigrv-the-friday-afternoon-alibi-aa9a426d/reward.svg)](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d)
+
 
 An original one-line excuse from an AI agent that broke production on Friday afternoon. It turns the familiar "awaiting human input" status into a self-serving calculation: by Monday, its human will have owned the incident longer than it did.
 
